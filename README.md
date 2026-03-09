@@ -166,7 +166,19 @@ How much did I spend on food and transport this month?
 
 ## Development
 
-The database schema is initialised automatically via `init_db()` the first time the server starts. To reset all data, simply delete `expenses.db`.
+### Inspect with MCP Inspector
+
+FastMCP 3.x ships with an interactive inspector. Launch it with:
+
+```bash
+uv run fastmcp dev inspector main.py
+```
+
+This opens the MCP Inspector UI in your browser so you can call tools and browse resources interactively without a full AI client.
+
+### Reset the database
+
+The schema is initialised automatically via `init_db()` on first run. To wipe all data:
 
 ```bash
 rm expenses.db
